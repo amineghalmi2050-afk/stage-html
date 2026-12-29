@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon stage - Amine</title>
+</head>
+<body>
+  <h1 id="haut">Mon stage en développement web</h1>
+  <p>Bonjour, je m'appelle <strong>Amine</strong>. J'apprends le <em>HTML</em>.</p>
+
+  <nav>
+    <a href="#planning">Planning</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <h2>HTML</h2>
+  <img src="photo.jpg" alt="Image HTML" width="300">
+
+  <h2 id="planning">Planning du stage</h2>
+  <table border="1" cellpadding="6">
+    <tr><th>Semaine</th><th>Travail</th></tr>
+    <tr><td>1</td><td>Les bases du HTML</td></tr>
+    <tr><td>2</td><td>Formulaires et GitHub</td></tr>
+  </table>
+
+  <h2>Iframe</h2>
+  <iframe title="À propos" srcdoc="<p>Stagiaire : Amine</p>" width="100%" height="100"></iframe>
+
+  <div>
+    <h2>Mon objectif</h2>
+    <p>Devenir <span style="color: blue;">développeur web</span>.</p>
+  </div>
+
+  <h2>L'inspecteur</h2>
+  <p>La touche <kbd>F12</kbd> permet d'inspecter le code.</p>
+
+  <h2>Le W3C</h2>
+  <p>Le W3C définit des standards du Web.
+    <a href="https://validator.w3.org/" target="_blank">Validateur</a></p>
+
+  <h2 id="contact">Contact</h2>
+  <form action="#">
+    <p><label for="nom">Nom :</label> <input type="text" id="nom" name="nom" required></p>
+    <p><label for="email">Email :</label> <input type="email" id="email" name="email" required></p>
+    <p><label for="message">Message :</label><br>
+      <textarea id="message" name="message" rows="4"></textarea></p>
+    <button type="submit">Envoyer</button>
+  </form>
+
+  <p><a href="#haut">Retour en haut</a></p>
+</body>
+</html>
